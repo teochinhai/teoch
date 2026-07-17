@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chronic Cough Decision Support Tool</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Chronic Cough Decision Support Tool</h1>
+        <p class="subtitle">Select the patient's symptoms to evaluate potential primary causes.</p>
+        
+        <div class="checker-card">
+            <form id="coughForm">
+                <h3>Symptom Checklist</h3>
+                
+                <label class="checkbox-label">
+                    <input type="checkbox" id="heartburn"> Heartburn, acid taste, or cough worse when lying flat
+                </label>
+                
+                <label class="checkbox-label">
+                    <input type="checkbox" id="postNasal"> Nasal congestion, runny nose, or frequent throat clearing
+                </label>
+                
+                <label class="checkbox-label">
+                    <input type="checkbox" id="wheezing"> Wheezing, chest tightness, or cough triggered by cold air/exercise
+                </label>
+
+                <label class="checkbox-label">
+                    <input type="checkbox" id="aceInhibitor"> Patient is currently taking blood pressure medication (like Ramipril/Lisinopril)
+                </label>
+
+                <button type="button" onclick="evaluateCough()">Analyze Symptoms</button>
+            </form>
+        </div>
+
+        <div id="resultBox" class="result-box hidden">
+            <h3>Assessment Result</h3>
+            <p id="diagnosisText"></p>
+            <small class="disclaimer">Disclaimer: This tool provides screening support based on common clinical guidelines. It does not replace professional medical diagnosis.</small>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
